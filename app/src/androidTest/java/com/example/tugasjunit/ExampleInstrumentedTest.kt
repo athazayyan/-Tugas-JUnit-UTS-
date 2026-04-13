@@ -11,9 +11,7 @@ import org.junit.Test
 /* * PENJELASAN UNIT TEST CASE (INSTRUMENTAL TEST):
  * 1. checkActivityIsVisible: Memastikan MainActivity berhasil dijalankan dan layout utama
  * (dengan ID 'main') terlihat oleh user.
- * 2. checkHelloWorldIsDisplayed: Memastikan teks default "Hello World!" tampil di layar
- * saat aplikasi pertama kali dibuka.
- * 3. testEmailInput: Hanya Memastikan tampil di layar dan menerima inputan (di sini bentuknya klik)
+ * 2. testEmailInput: Hanya Memastikan tampil di layar dan menerima inputan (di sini bentuknya klik)
  *
  */
 class ExampleInstrumentedTest {
